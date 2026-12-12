@@ -1,11 +1,10 @@
 plugins {
     id 'com.android.application'
-    id 'kotlin-android'
 }
 
 android {
     namespace "cn.blogss.androidstudy"
-    compileSdk 33
+    compileSdk 36
 
     defaultConfig {
         applicationId "cn.blogss.androidstudy"
@@ -36,16 +35,6 @@ android {
         }
     }
 
-    /*修改生成的apk文件的名称*/
-    applicationVariants.all { variant ->
-        variant.outputs.all { output ->
-            def outputFile = output.outputFile
-            if (outputFile != null && outputFile.name.endsWith('.apk')) {
-                def fileName = "AndroidStudy_${variant.versionName}_${variant.buildType.name}"
-                outputFileName = fileName
-            }
-        }
-    }
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_21

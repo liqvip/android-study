@@ -1,9 +1,8 @@
 apply plugin: 'com.android.library'
-apply plugin: 'kotlin-android'
 
 android {
     namespace "cn.blogss.helper"
-    compileSdk 33
+    compileSdk 36
 
     defaultConfig {
         minSdk 24

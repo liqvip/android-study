@@ -4,7 +4,7 @@ plugins {
 
 android {
     namespace "cn.blogss.jni"
-    compileSdk 33
+    compileSdk 36
 
     defaultConfig {
         minSdk 24
@@ -24,7 +24,7 @@ android {
     externalNativeBuild {
         cmake {
             path "src/main/cpp/CMakeLists.txt"
-            version "3.18.1"
+            version "3.22.1"
         }
     }
     // 指定 ndk 版本
