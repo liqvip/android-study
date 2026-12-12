@@ -40,17 +40,17 @@ dependencies {
     androidTestImplementation composeBom
 
     implementation libs.material3
-    implementation libs.androidx.ui
+    implementation libs.androidx.compose.ui
     implementation libs.androidx.activity.compose
     implementation libs.lifecycle.viewmodel.compose
 
     // Android Studio Preview support
-    implementation libs.androidx.ui.tooling.preview
-    debugImplementation libs.androidx.ui.tooling
+    implementation libs.androidx.compose.ui.tooling.preview
+    debugImplementation libs.androidx.compose.ui.tooling
 
     // UI Tests
-    androidTestImplementation libs.androidx.ui.test.junit4
-    debugImplementation libs.androidx.ui.test.manifest
+    androidTestImplementation libs.androidx.compose.ui.test.junit4
+    debugImplementation libs.androidx.compose.ui.test.manifest
 
     implementation fileTree(dir: 'libs', include: ['*.jar'])
     implementation libs.androidx.appcompat

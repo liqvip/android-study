@@ -46,19 +46,19 @@ androidx-activity-compose = { module = "androidx.activity:activity-compose", ver
 # Lifecycle ViewModel Compose 集成库，提供 viewModel() Composable 函数，在 Compose 中直接获取 ViewModel 实例
 lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose" }
 # Material Design 3 Compose 组件库，提供 Material You 风格的 UI 组件
-androidx-material3 = { module = "androidx.compose.material3:material3" }
+androidx-compose-material3 = { module = "androidx.compose.material3:material3" }
 # Compose UI 核心库，提供布局、绘制、输入处理等基础能力
-androidx-ui = { module = "androidx.compose.ui:ui" }
+androidx-compose-ui = { module = "androidx.compose.ui:ui" }
 # Material Design 3 Compose 组件库（别名）
 material3 = { module = "androidx.compose.material3:material3" }
 # Compose UI 的 JUnit4 测试规则，用于编写 UI 自动化测试
-androidx-ui-test-junit4 = { module = "androidx.compose.ui:ui-test-junit4" }
+androidx-compose-ui-test-junit4 = { module = "androidx.compose.ui:ui-test-junit4" }
 # Compose UI 测试所需的 AndroidManifest 配置，供测试 APK 使用
-androidx-ui-test-manifest = { module = "androidx.compose.ui:ui-test-manifest" }
+androidx-compose-ui-test-manifest = { module = "androidx.compose.ui:ui-test-manifest" }
 # Compose UI 调试工具，提供布局检查器和运行时调试支持
-androidx-ui-tooling = { module = "androidx.compose.ui:ui-tooling" }
+androidx-compose-ui-tooling = { module = "androidx.compose.ui:ui-tooling" }
 # Compose UI 预览注解，支持在 Android Studio 中实时预览 Composable
-androidx-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
+androidx-compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
 
 # RecyclerView 高性能列表/网格组件，支持大数据集的高效滚动展示
 androidx-recyclerview = { group = "androidx.recyclerview", name = "recyclerview", version.ref = "recyclerview" }
@@ -68,12 +68,7 @@ disklrucache = { module = "com.jakewharton:disklrucache", version.ref = "disklru
 glide = { module = "com.github.bumptech.glide:glide", version.ref = "glide" }
 # Google Material Design 传统 View 体系组件库（非 Compose）
 google-material = { group = "com.google.android.material", name = "material", version.ref = "material" }
-# Kotlin 协程 Android 扩展，提供 Dispatchers.Main 主线程调度器
-kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "kotlinx-coroutines-android" }
-# Kotlin 协程核心库，提供 launch、async、Flow 等协程基础设施
-kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines-core" }
-# Kotlin 官方 JSON 序列化/反序列化库，编译期生成代码，无反射
-kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization-json" }
+
 # Square 出品的 JSON 解析库，轻量高效，支持 Kotlin 和注解驱动
 moshi = { module = "com.squareup.moshi:moshi", version.ref = "moshi" }
 # Square 出品的 HTTP 客户端（新版），支持 HTTP/2、连接池、拦截器
@@ -84,6 +79,13 @@ okhttp-v3149 = { module = "com.squareup.okhttp3:okhttp", version.ref = "okhttp-v
 rxandroid = { module = "io.reactivex.rxjava3:rxandroid", version.ref = "rxandroid" }
 # RxJava 3 响应式编程框架，基于观察者模式处理异步数据流
 rxjava3-rxjava = { module = "io.reactivex.rxjava3:rxjava", version.ref = "rxjava-version" }
+
+# Kotlin 协程 Android 扩展，提供 Dispatchers.Main 主线程调度器
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "kotlinx-coroutines-android" }
+# Kotlin 协程核心库，提供 launch、async、Flow 等协程基础设施
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines-core" }
+# Kotlin 官方 JSON 序列化/反序列化库，编译期生成代码，无反射
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization-json" }
 
 androidx-espresso-core = { module = "androidx.test.espresso:espresso-core", version.ref = "espresso-core" }
 androidx-junit = { module = "androidx.test.ext:junit", version.ref = "junit-version" }

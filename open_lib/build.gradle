@@ -45,13 +45,13 @@ dependencies {
     androidTestImplementation composeBom
 
     implementation libs.material3
-    implementation libs.androidx.ui
+    implementation libs.androidx.compose.ui
     implementation libs.androidx.activity.compose
     implementation libs.lifecycle.viewmodel.compose
 
     // Android Studio Preview support
-    implementation libs.androidx.ui.tooling.preview
-    debugImplementation libs.androidx.ui.tooling
+    implementation libs.androidx.compose.ui.tooling.preview
+    debugImplementation libs.androidx.compose.ui.tooling
 
     testImplementation libs.junit
     androidTestImplementation 'androidx.test.ext:junit:1.1.5'
