@@ -3,6 +3,7 @@
 
 # 版本标志符
 [versions]
+androidGradlePlugin = "9.0.0"
 activity-compose = "1.13.0"
 compose-bom = "2026.03.01"
 core-ktx = "1.9.0"
@@ -95,7 +96,8 @@ junit = { module = "junit:junit", version.ref = "junit" }
 
 # 声明插件版本，插件 id + 版本号
 [plugins]
-org-jetbrains-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+com-android-application = { id = "com.android.application", version.ref = "androidGradlePlugin"}
+com-android-library = { id = "com.android.library", version.ref = "androidGradlePlugin"}
 compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 # Kotlin 官方出品，序列化框架，编译期生成代码
 kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }

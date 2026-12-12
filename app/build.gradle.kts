@@ -4,7 +4,7 @@ import java.io.FileInputStream
 import java.util.Properties
 
 plugins {
-    id("com.android.application")
+    alias(libs.plugins.com.android.application)
 }
 
 val keystorePropertiesFile = rootProject.file("keystore.properties")
@@ -37,13 +37,13 @@ android {
         getByName("debug") {
             keyAlias = keystoreProperties["keyAlias"] as String
             keyPassword = keystoreProperties["keyPassword"] as String
-            storeFile = file(keystoreProperties["storeFile"] as String)
+            storeFile = rootProject.file(keystoreProperties["storeFile"] as String)
             storePassword = keystoreProperties["storePassword"] as String
         }
         create("release") {
             keyAlias = keystoreProperties["keyAlias"] as String
             keyPassword = keystoreProperties["keyPassword"] as String
-            storeFile = file(keystoreProperties["storeFile"] as String)
+            storeFile = rootProject.file(keystoreProperties["storeFile"] as String)
             storePassword = keystoreProperties["storePassword"] as String
         }
     }
@@ -54,6 +54,7 @@ android {
         debug {
             /*是否开启代码混淆，默认false*/
             isMinifyEnabled = false
+            signingConfig = signingConfigs.getByName("debug")
             /*混淆规则配置文件*/
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),

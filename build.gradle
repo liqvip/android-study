@@ -3,7 +3,7 @@
 // 2. KGP 插件
 // 3. CGP 插件
 
-// KGP 版本说明
+// KGP 版本说明(AGP 9.0及其以上 已内置 Kotlin 支持，需要移除 KGP 插件)
 // https://kotlinlang.org/docs/gradle-configure-project.html?utm_campaign=gradle-jvm-toolchain&utm_medium=kgp&utm_source=warnings#apply-the-plugin
 
 // AGP 版本说明
@@ -21,9 +21,8 @@ plugins {
      * see Applying external plugins with same version to subprojects.
      */
 
-    id 'com.android.application' version '9.0.0' apply false
-    id 'com.android.library' version '9.0.0' apply false
-    alias(libs.plugins.org.jetbrains.kotlin.android) apply false
+    alias(libs.plugins.com.android.application) apply false
+    alias(libs.plugins.com.android.library) apply false
     alias(libs.plugins.compose.compiler) apply false
     alias(libs.plugins.kotlin.serialization) apply false
 }
