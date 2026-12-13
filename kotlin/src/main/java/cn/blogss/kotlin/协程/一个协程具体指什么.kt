@@ -22,6 +22,7 @@ fun main() {
             // 打印线程调度器
             println("dispatch: $dispatch")
         }
+        // job 负责协程的开始/取消/状态判断等
         println("job: $job")
         println("innerScope: $innerScope")
         // 返回的 job 对象和 innerScope 是同一个
