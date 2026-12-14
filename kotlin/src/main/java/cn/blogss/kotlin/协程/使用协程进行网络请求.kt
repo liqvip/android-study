@@ -1,29 +1,12 @@
 package cn.blogss.kotlin.协程
 
-import cn.blogss.kotlin.network.ApiConfig
-import cn.blogss.kotlin.network.service.JokeService
+import cn.blogss.kotlin.network.NetworkManager
 import kotlinx.coroutines.runBlocking
-import kotlinx.serialization.json.Json
-import okhttp3.MediaType.Companion.toMediaType
-import retrofit2.Retrofit
-import retrofit2.converter.kotlinx.serialization.asConverterFactory
 
 fun main() = runBlocking {
-    val json = Json {
-        ignoreUnknownKeys = true
-        coerceInputValues = true
-    }
-
-    val retrofit = Retrofit.Builder()
-        .baseUrl(ApiConfig.baseUrl)
-        .addConverterFactory(json.asConverterFactory("application/json".toMediaType()))
-        .build()
-
-    val jokeService = retrofit.create(JokeService::class.java)
 
     try {
-        // suspend 方法：runBlocking 会一直挂着等响应，不会提前结束进程
-        val resp = jokeService.getJoke()
+        val resp = NetworkManager.jokeService.getJoke()
 
         if (resp.error) {
             println("接口返回错误：code=${resp.code}, message=${resp.message}")
