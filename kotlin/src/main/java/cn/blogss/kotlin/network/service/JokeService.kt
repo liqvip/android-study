@@ -2,6 +2,7 @@ package cn.blogss.kotlin.network.service
 
 import cn.blogss.kotlin.dto.Joke
 import cn.blogss.kotlin.network.BaseResponse
+import retrofit2.Call
 import retrofit2.http.GET
 import retrofit2.http.Query
 
@@ -20,4 +21,14 @@ interface JokeService {
         @Query("type") type: String = "single",
         @Query("safe-mode") safeMode: Boolean = true
     ): BaseResponse<List<Joke>>
+
+    /**
+     * 回调型接口
+     */
+    @GET("joke/Any")
+    fun getJoke2(
+        @Query("amount") amount: Int = 3,
+        @Query("type") type: String = "single",
+        @Query("safe-mode") safeMode: Boolean = true
+    ): Call<BaseResponse<List<Joke>>>
 }
