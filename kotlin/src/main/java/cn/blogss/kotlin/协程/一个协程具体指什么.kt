@@ -10,6 +10,9 @@ import kotlin.coroutines.ContinuationInterceptor
 import kotlin.coroutines.EmptyCoroutineContext
 
 
+/**
+ * 可以把 Job 或者 Coroutine 看成一个协程
+ */
 fun main() {
     runBlocking {
         val scope = CoroutineScope(EmptyCoroutineContext)

@@ -9,7 +9,7 @@ import kotlin.coroutines.EmptyCoroutineContext
 import kotlin.time.Duration.Companion.milliseconds
 
 /**
- * 父子协程的关系
+ * 父子协程的关系：讨论父子协程的时候，应该把 Job 看作一个协程，因为父子协程是 Job 来管理的
  * 父子协程的结构化结束
  */
 fun main() = runBlocking<Unit> {
