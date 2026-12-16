@@ -3,7 +3,7 @@
 
 # 版本标志符
 [versions]
-androidGradlePlugin = "9.0.0"
+androidGradlePlugin = "9.1.0"
 activity-compose = "1.13.0"
 compose-bom = "2026.03.01"
 core-ktx = "1.9.0"
@@ -28,6 +28,7 @@ material = "1.9.0"
 activity-ktx = "1.9.2"
 rxandroid = "3.0.0"
 rxjava-version = "3.0.7"
+lifecycleRuntimeKtx = "2.11.1"
 
 # 别名映射到 GAV(group, artifact, version) 坐标
 [libraries]
@@ -96,6 +97,8 @@ androidx-espresso-core = { module = "androidx.test.espresso:espresso-core", vers
 androidx-junit = { module = "androidx.test.ext:junit", version.ref = "junit-version" }
 # JUnit 4 单元测试框架
 junit = { module = "junit:junit", version.ref = "junit" }
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+androidx-compose-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
 
 # 声明依赖项包
 [bundles]

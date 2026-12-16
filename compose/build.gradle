@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace 'cn.blogss.compose'
-    compileSdk 36
+    compileSdk 37
 
     defaultConfig {
         minSdk 24
@@ -34,6 +34,9 @@ android {
 }
 
 dependencies {
+    implementation libs.androidx.compose.ui.graphics
+    implementation libs.androidx.lifecycle.runtime.ktx
+
     // Compose 相关依赖，使用物料清单 BoM(bill of meterial)
 
     // 1. [Compose 物料清单介绍](https://developer.android.com/develop/ui/compose/bom?hl=zh-cn)
