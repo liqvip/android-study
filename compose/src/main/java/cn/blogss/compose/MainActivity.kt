@@ -42,6 +42,7 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 @Composable
 fun GreetingPreview() {
     AndroidStudyTheme {
-        MutableState和代理属性by关键字()
+//        MutableState和代理属性by关键字()
+        传统界面在compose中的等价物()
     }
 }
