@@ -10,6 +10,11 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import cn.blogss.compose.ui.theme.AndroidStudyTheme
@@ -24,7 +29,9 @@ class MainActivity : ComponentActivity() {
                     Column(modifier = Modifier.padding(innerPadding)) {
 //        MutableState和代理属性by关键字()
 //        传统界面在compose中的等价物()
-                        Modifier到底是什么强大又难懂的核心概念()
+//                        Modifier到底是什么强大又难懂的核心概念()
+                        var count by remember { mutableIntStateOf(0) }
+                        无状态和状态提升(count, {count++})
 
                     }
                 }
