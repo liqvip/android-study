@@ -2,6 +2,7 @@ package cn.blogss.core.message
 
 import android.os.Handler
 import android.os.HandlerThread
+import android.os.Looper
 import android.os.Message
 import android.util.Log
 import android.view.LayoutInflater
@@ -14,12 +15,11 @@ class MessageActivity : BaseActivity<ActivityMessageBinding, BaseViewModel>() {
         Log.i(TAG, Thread.currentThread().name+" execute run method.")
     }
 
-    private val handler = object: Handler() {
-        override fun handleMessage(msg: Message) {
-            Log.i(TAG, Thread.currentThread().name+" execute handleMessage method.")
-        }
-    }
-
+    /**
+     * 这个 handler 的消息回调在主线程
+     * 因为是在主线程创建的，绑定主线程的 Looper
+     */
+    lateinit var  handler: Handler
     companion object {
         private const val TAG = "MessageActivity"
     }
@@ -55,6 +55,11 @@ class MessageActivity : BaseActivity<ActivityMessageBinding, BaseViewModel>() {
     }
 
     override fun initData() {
+        handler = Handler(Looper.getMainLooper()) {
+            Log.i(TAG, Thread.currentThread().name+" execute handleMessage method.")
+            return@Handler true
+        }
+
         myHandler = Handler(handlerThread.looper) {
             // 子线程模拟耗时操作
             Thread.sleep(2000)
