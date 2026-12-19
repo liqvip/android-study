@@ -19,16 +19,17 @@ constraintlayout = "2.1.4"
 kotlinx-coroutines-android = "1.10.2"
 kotlinx-coroutines-core = "1.10.2"
 kotlinx-serialization-json = "1.7.3"
+
 moshi = "1.15.2"
 okhttp = "5.3.2"
 okhttp-version = "3.14.9"
 retrofit = "3.0.0"
-recyclerview = "1.3.1"
+androidx-recyclerview = "1.3.1"
 material = "1.9.0"
 activity-ktx = "1.9.2"
 rxandroid = "3.0.0"
 rxjava-version = "3.0.7"
-lifecycleRuntimeKtx = "2.11.1"
+androidx-lifecycle = "2.11.1"
 
 # 别名映射到 GAV(group, artifact, version) 坐标
 [libraries]
@@ -40,30 +41,32 @@ androidx-constraintlayout = { group = "androidx.constraintlayout", name = "const
 androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "core-ktx" }
 # Activity 的 Kotlin 扩展，提供 viewModels() 等委托属性和 Result API
 activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "activity-ktx"}
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "androidx-lifecycle" }
 
 # Compose BOM（物料清单），统一管理所有 Compose 组件的版本号
 androidx-compose-bom = { module = "androidx.compose:compose-bom", version.ref = "compose-bom" }
 # Compose 与 Activity 的集成库，在 Activity 中承载 Compose UI
 androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activity-compose" }
 # Lifecycle ViewModel Compose 集成库，提供 viewModel() Composable 函数，在 Compose 中直接获取 ViewModel 实例
-lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose" }
+androidx-lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "androidx-lifecycle" }
+
 # Material Design 3 Compose 组件库，提供 Material You 风格的 UI 组件
 androidx-compose-material3 = { module = "androidx.compose.material3:material3" }
 # Compose UI 核心库，提供布局、绘制、输入处理等基础能力
 androidx-compose-ui = { module = "androidx.compose.ui:ui" }
-# Material Design 3 Compose 组件库（别名）
-material3 = { module = "androidx.compose.material3:material3" }
+androidx-compose-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
 # Compose UI 的 JUnit4 测试规则，用于编写 UI 自动化测试
 androidx-compose-ui-test-junit4 = { module = "androidx.compose.ui:ui-test-junit4" }
 # Compose UI 测试所需的 AndroidManifest 配置，供测试 APK 使用
 androidx-compose-ui-test-manifest = { module = "androidx.compose.ui:ui-test-manifest" }
+
 # Compose UI 调试工具，提供布局检查器和运行时调试支持
 androidx-compose-ui-tooling = { module = "androidx.compose.ui:ui-tooling" }
 # Compose UI 预览注解，支持在 Android Studio 中实时预览 Composable
 androidx-compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
 
 # RecyclerView 高性能列表/网格组件，支持大数据集的高效滚动展示
-androidx-recyclerview = { group = "androidx.recyclerview", name = "recyclerview", version.ref = "recyclerview" }
+androidx-recyclerview = { group = "androidx.recyclerview", name = "recyclerview", version.ref = "androidx-recyclerview" }
 # Jake Wharton 的磁盘 LRU 缓存库，基于 LinkedHashMap 实现有界磁盘缓存
 disklrucache = { module = "com.jakewharton:disklrucache", version.ref = "disklrucache" }
 # Glide 图片加载框架，支持图片加载、缓存、变换和生命周期管理
@@ -97,8 +100,6 @@ androidx-espresso-core = { module = "androidx.test.espresso:espresso-core", vers
 androidx-junit = { module = "androidx.test.ext:junit", version.ref = "junit-version" }
 # JUnit 4 单元测试框架
 junit = { module = "junit:junit", version.ref = "junit" }
-androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
-androidx-compose-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
 
 # 声明依赖项包
 [bundles]

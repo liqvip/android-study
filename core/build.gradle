@@ -39,10 +39,8 @@ dependencies {
     implementation composeBom
     androidTestImplementation composeBom
 
-    implementation libs.material3
     implementation libs.androidx.compose.ui
     implementation libs.androidx.activity.compose
-    implementation libs.lifecycle.viewmodel.compose
 
     // Android Studio Preview support
     implementation libs.androidx.compose.ui.tooling.preview

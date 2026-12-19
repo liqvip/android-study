@@ -34,7 +34,6 @@ android {
 }
 
 dependencies {
-    implementation libs.androidx.compose.ui.graphics
     implementation libs.androidx.lifecycle.runtime.ktx
 
     // Compose 相关依赖，使用物料清单 BoM(bill of meterial)
@@ -43,9 +42,7 @@ dependencies {
     // 2. [BOM 与 Compose 依赖库版本对应关系]https://developer.android.com/jetpack/compose/bom/bom-mapping?hl=zh-cn
     // 3 .[Compose 依赖项介绍](https://developer.android.com/develop/ui/compose/setup-compose-dependencies-and-compiler?hl=zh-cn#setup-compose-dependencies)
 
-
-
-    def composeBom = platform('androidx.compose:compose-bom:2026.03.01')
+    def composeBom = platform(libs.androidx.compose.bom)
     implementation composeBom
     androidTestImplementation composeBom
 
@@ -54,17 +51,18 @@ dependencies {
      *（设计组件）          （通用组件）           （核心引擎）
      */
     implementation libs.androidx.compose.material3
-    implementation libs.androidx.compose.ui
 
     // Android Studio Preview support
     implementation libs.androidx.compose.ui.tooling.preview
     debugImplementation libs.androidx.compose.ui.tooling
 
+    implementation libs.androidx.activity.compose
+    implementation libs.androidx.lifecycle.viewmodel.compose
+
     // UI Tests
     androidTestImplementation libs.androidx.compose.ui.test.junit4
     debugImplementation libs.androidx.compose.ui.test.manifest
 
-    implementation libs.androidx.activity.compose
     implementation libs.androidx.core.ktx
     implementation libs.androidx.appcompat
     implementation libs.google.material
