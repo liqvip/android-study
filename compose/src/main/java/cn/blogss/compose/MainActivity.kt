@@ -40,7 +40,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-@Preview(showBackground = true)
+@BasePreview
 @Composable
 fun GreetingPreview() {
     AndroidStudyTheme {
