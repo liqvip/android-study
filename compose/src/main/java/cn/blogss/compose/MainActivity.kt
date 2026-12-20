@@ -43,10 +43,10 @@ class MainActivity : ComponentActivity() {
 @BasePreview
 @Composable
 fun GreetingPreview() {
-    AndroidStudyTheme {
+
 //        MutableState和代理属性by关键字()
 //        传统界面在compose中的等价物()
 //        Modifier到底是什么强大又难懂的核心概念()
-        单一信息源和单向数据流()
-    }
+//        单一信息源和单向数据流()
+//    MaterialTheme定制MaterialDesign()
 }
