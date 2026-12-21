@@ -17,6 +17,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import cn.blogss.compose.mvvm.TaskRoute
 import cn.blogss.compose.ui.theme.AndroidStudyTheme
 
 class MainActivity : ComponentActivity() {
@@ -32,7 +33,7 @@ class MainActivity : ComponentActivity() {
 //                        Modifier到底是什么强大又难懂的核心概念()
 //                        var count by remember { mutableIntStateOf(0) }
 //                        无状态和状态提升(count, {count++})
-
+//                        TaskRoute()
                     }
                 }
             }
