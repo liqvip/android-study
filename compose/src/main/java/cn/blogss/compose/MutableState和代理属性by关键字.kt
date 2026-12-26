@@ -14,6 +14,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 
+/**
+ * 使用 MutableState 自动更新更新界面
+ */
 @SuppressLint("UnrememberedMutableState")
 @Composable
 fun MutableState和代理属性by关键字(){

@@ -20,4 +20,5 @@ fun main() = runBlocking {
     } catch (e: Exception) {
         e.printStackTrace()
     }
+    println("main end")
 }

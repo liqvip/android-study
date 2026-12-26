@@ -34,8 +34,6 @@ android {
 }
 
 dependencies {
-    implementation libs.androidx.lifecycle.runtime.ktx
-
     // Compose 相关依赖，使用物料清单 BoM(bill of meterial)
 
     // 1. [Compose 物料清单介绍](https://developer.android.com/develop/ui/compose/bom?hl=zh-cn)
@@ -51,6 +49,8 @@ dependencies {
      *（设计组件）          （通用组件）           （核心引擎）
      */
     implementation libs.androidx.compose.material3
+    implementation libs.androidx.compose.foundation
+    implementation libs.androidx.compose.ui
 
     // Android Studio Preview support
     implementation libs.androidx.compose.ui.tooling.preview
@@ -58,6 +58,10 @@ dependencies {
 
     implementation libs.androidx.activity.compose
     implementation libs.androidx.lifecycle.viewmodel.compose
+
+    implementation(libs.androidx.navigation3.ui)
+    implementation(libs.androidx.navigation3.runtime)
+    implementation(libs.androidx.lifecycle.viewmodel.navigation3)
 
     // UI Tests
     androidTestImplementation libs.androidx.compose.ui.test.junit4
