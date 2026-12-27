@@ -23,7 +23,6 @@ fun main(){
             delay(1000.milliseconds)
             // 抛出 CancellationException 异常，会取消父协程
             // 父协程取消了，子协程会跟着取消
-            // 异常流程不同于取消流程，异常流程除了会取消协程自身，还会继续往上取消它的父协程
             throw CancellationException("User invalid!")
         }
 

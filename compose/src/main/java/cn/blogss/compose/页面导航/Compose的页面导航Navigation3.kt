@@ -21,7 +21,8 @@ import androidx.navigation3.ui.NavDisplay
  * Navigation 3 是一个专为与 Compose 搭配使用而设计的导航库
  * [了解并实现基本功能](https://developer.android.com/guide/navigation/navigation-3/basics?hl=zh-cn)
  *
- * 在 Navigation 3 中，返回堆栈实际上不包含内容。而是包含对内容的引用，称为键。键可以是任何类型，但通常是简单的可序列化数据类
+ * 在 Navigation 3 中，返回堆栈实际上不包含内容。而是包含对内容的引用，称为键(key)。
+ * 键可以是任何类型，但通常是简单的可序列化数据类
  *
  *
  */
