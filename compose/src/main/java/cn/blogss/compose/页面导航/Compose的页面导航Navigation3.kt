@@ -1,21 +1,15 @@
 package cn.blogss.compose.页面导航
 
-import androidx.compose.foundation.background
-import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.Button
-import androidx.compose.material3.Divider
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.remember
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.navigation3.runtime.NavEntry
 import androidx.navigation3.ui.NavDisplay
+import cn.blogss.compose.页面导航.page.BluePage
+import cn.blogss.compose.页面导航.page.GreenPage
 
 /**
  * Navigation 3 是一个专为与 Compose 搭配使用而设计的导航库
@@ -46,7 +40,7 @@ fun Compose的页面导航Navigation3() {
             when(key) {
                 // 导航内容使用 NavEntry 来建模
                 is Home -> NavEntry(key) {
-                    ContentGreen("Welcome to Nav3") {
+                    GreenPage("Welcome to Nav3") {
                         Button(onClick = {
                             // 将一个 key 推入返回堆栈中
                             backStack.add(Product("123"))
@@ -58,7 +52,7 @@ fun Compose的页面导航Navigation3() {
 
 
                 is Product -> NavEntry(key) {
-                    ContentBlue("Product ${key.id} ")
+                    BluePage("Product ${key.id} ")
                 }
 
                 else -> NavEntry(Unit) {
@@ -69,25 +63,7 @@ fun Compose的页面导航Navigation3() {
     )
 }
 
-@Composable
-fun ContentGreen(text: String, content: @Composable () -> Unit) {
-    Box(Modifier.background(Color.Green).fillMaxSize()) {
-        Column {
-            Text(text)
-            HorizontalDivider()
-            content()
-        }
-    }
-}
 
-@Composable
-fun ContentBlue(text: String) {
-    Box(Modifier.background(Color.Blue).fillMaxSize()) {
-        Column {
-            Text(text)
-        }
-    }
-}
 
 @Preview
 @Composable

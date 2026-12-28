@@ -19,6 +19,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import cn.blogss.compose.mvvm.TaskRoute
 import cn.blogss.compose.ui.theme.AndroidStudyTheme
+import cn.blogss.compose.页面导航.Compose的页面导航Navigation3
+import cn.blogss.compose.页面导航.保存返回堆栈
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -34,6 +36,8 @@ class MainActivity : ComponentActivity() {
 //                        var count by remember { mutableIntStateOf(0) }
 //                        无状态和状态提升(count, {count++})
 //                        TaskRoute()
+//                        Compose的页面导航Navigation3()
+//                        保存返回堆栈()
                     }
                 }
             }
