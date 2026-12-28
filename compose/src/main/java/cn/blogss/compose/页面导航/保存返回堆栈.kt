@@ -38,14 +38,14 @@ fun 保存返回堆栈() {
         entryProvider = { key ->
             when(key) {
                 is PageA -> NavEntry(key) {
-                    GreenPage("Welcome to Nav3") {
+                    GreenPage("Welcome to Nav3", content =  {
                         Button(onClick = {
                             // 将一个 key 推入返回堆栈中
                             backStack.add(PageB("123"))
                         }) {
                             Text("Click to navigate")
                         }
-                    }
+                    })
                 }
                 is PageB -> NavEntry(key) {
                     BluePage("Product ${key.id} ")

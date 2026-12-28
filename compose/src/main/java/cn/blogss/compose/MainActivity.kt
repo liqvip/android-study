@@ -21,6 +21,7 @@ import cn.blogss.compose.mvvm.TaskRoute
 import cn.blogss.compose.ui.theme.AndroidStudyTheme
 import cn.blogss.compose.页面导航.Compose的页面导航Navigation3
 import cn.blogss.compose.页面导航.保存返回堆栈
+import cn.blogss.compose.页面导航.将ViewModel的作用域限定在单个页面
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -38,6 +39,7 @@ class MainActivity : ComponentActivity() {
 //                        TaskRoute()
 //                        Compose的页面导航Navigation3()
 //                        保存返回堆栈()
+                        将ViewModel的作用域限定在单个页面()
                     }
                 }
             }

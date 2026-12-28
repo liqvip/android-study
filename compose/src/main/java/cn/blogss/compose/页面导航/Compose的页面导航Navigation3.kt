@@ -40,14 +40,14 @@ fun Compose的页面导航Navigation3() {
             when(key) {
                 // 导航内容使用 NavEntry 来建模
                 is Home -> NavEntry(key) {
-                    GreenPage("Welcome to Nav3") {
+                    GreenPage("Welcome to Nav3", content =  {
                         Button(onClick = {
                             // 将一个 key 推入返回堆栈中
                             backStack.add(Product("123"))
                         }) {
                             Text("Click to navigate")
                         }
-                    }
+                    })
                 }
 
 
